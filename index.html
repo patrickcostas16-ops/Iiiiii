@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ebook Interativo — Substâncias Inorgânicas e Sais Minerais</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar" aria-label="Navegação do ebook">
+    <div class="brand">
+      <span class="brand-mark">SAS</span>
+      <div>
+        <strong>Bioquímica Fácil</strong>
+        <small>Ebook navegável</small>
+      </div>
+    </div>
+    <input id="search" type="search" placeholder="Buscar tópico..." aria-label="Buscar tópico" />
+    <nav id="toc" class="toc" aria-label="Sumário"></nav>
+  </aside>
+
+  <main class="reader">
+    <header class="hero page active" id="cover">
+      <p class="eyebrow">Documento estilo material didático</p>
+      <h1>Substâncias Inorgânicas, Água e Sais Minerais</h1>
+      <p class="lead">Um ebook funcional, com páginas navegáveis, explicações simples e espaço para inserir imagens, gráficos, fórmulas, infográficos e representações.</p>
+      <div class="cover-grid">
+        <div><strong>Como usar:</strong><br />Clique nos tópicos do sumário, avance página por página ou pesquise pelo assunto.</div>
+        <div><strong>Objetivo:</strong><br />Entender devagar, em partes, a importância dos minerais no corpo humano.</div>
+      </div>
+      <button class="primary" data-next>Começar leitura</button>
+    </header>
+
+    <section id="pages" aria-live="polite"></section>
+
+    <footer class="pager" aria-label="Controles de página">
+      <button data-prev>← Página anterior</button>
+      <span id="pageIndicator">Capa</span>
+      <button data-next>Próxima página →</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
